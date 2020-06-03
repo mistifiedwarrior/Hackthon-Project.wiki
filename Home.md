@@ -1,1 +1,1 @@
-Welcome to the Hackthon-Project wiki!
+Welcome to the Go2Shop wiki!
