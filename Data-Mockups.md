@@ -1,5 +1,8 @@
 Data we used:
 
+***
+
+
 User = {
 
   name,
@@ -27,6 +30,8 @@ User = {
   },
 
 };
+
+
 
 Shopkeeper = {
 
@@ -83,5 +88,7 @@ Shopkeeper = {
   },
 
 };
+
+
 
 AppOwner = { name, email, password };
