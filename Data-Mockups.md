@@ -31,7 +31,7 @@ User = {
 
 };
 
-
+***
 
 Shopkeeper = {
 
@@ -89,6 +89,6 @@ Shopkeeper = {
 
 };
 
-
+***
 
 AppOwner = { name, email, password };
