@@ -53,7 +53,7 @@ To contribute for this project you need to do the following things.
 
    src directory for source files those are responsible for back-end.
 
-   scripts directory for dev setup, there are git hook; **make sure you run this script when you have cloned the repository.**
+   devSetup directory for dev setup, there are git hook; **make sure you run this script when you have cloned the repository.**
 
    #### to run hook scripts go to your project directory then run these commands
 
