@@ -57,9 +57,9 @@ To contribute for this project you need to do the following things.
 
    #### to run hook scripts go to your project directory then run these commands
 
-   `chmod +x scripts/gitHooks.sh`
+   `chmod +x devSetup/hooks.sh`
 
-   `./scripts/gitHooks.sh`
+   `./devSetup/hooks.sh`
 
 
 
